@@ -1,0 +1,105 @@
+{
+  "description": "Configuration du jeu Tic-Tac-Toe avec Dobot",
+
+  "camera_image_path": "default.jpg",
+
+  "ai_difficulty": "hard",
+
+  "safe_height": 80,
+  "grab_height": -10,
+
+  "positions": {
+    "case_1": {
+      "x": 200,
+      "y": -100,
+      "z": 50,
+      "r": 0
+    },
+    "case_2": {
+      "x": 200,
+      "y": 0,
+      "z": 50,
+      "r": 0
+    },
+    "case_3": {
+      "x": 200,
+      "y": 100,
+      "z": 50,
+      "r": 0
+    },
+    "case_4": {
+      "x": 250,
+      "y": -100,
+      "z": 50,
+      "r": 0
+    },
+    "case_5": {
+      "x": 250,
+      "y": 0,
+      "z": 50,
+      "r": 0
+    },
+    "case_6": {
+      "x": 250,
+      "y": 100,
+      "z": 50,
+      "r": 0
+    },
+    "case_7": {
+      "x": 300,
+      "y": -100,
+      "z": 50,
+      "r": 0
+    },
+    "case_8": {
+      "x": 300,
+      "y": 0,
+      "z": 50,
+      "r": 0
+    },
+    "case_9": {
+      "x": 300,
+      "y": 100,
+      "z": 50,
+      "r": 0
+    },
+    "cube_o_1": {
+      "x": 150,
+      "y": 150,
+      "z": 50,
+      "r": 0
+    },
+    "cube_o_2": {
+      "x": 150,
+      "y": 130,
+      "z": 50,
+      "r": 0
+    },
+    "cube_o_3": {
+      "x": 150,
+      "y": 110,
+      "z": 50,
+      "r": 0
+    },
+    "cube_o_4": {
+      "x": 150,
+      "y": 90,
+      "z": 50,
+      "r": 0
+    },
+    "cube_o_5": {
+      "x": 150,
+      "y": 70,
+      "z": 50,
+      "r": 0
+    }
+  },
+
+  "color_detection": {
+    "blue_lower_hsv": [90, 50, 50],
+    "blue_upper_hsv": [130, 255, 255],
+    "yellow_lower_hsv": [20, 100, 100],
+    "yellow_upper_hsv": [30, 255, 255],
+    "min_cube_area": 500
+  }
+}
